@@ -1,1 +1,6 @@
-{"version": "0.0.0", "wheel": "", "dmg": "", "exe": ""}
+{
+  "version": "1.0.13",
+  "wheel": "https://github.com/EdarArts/syncalign/releases/download/v1.0.13/montajix-1.0.13-py3-none-any.whl",
+  "dmg": "https://github.com/EdarArts/syncalign/releases/download/v1.0.13/SyncAlign-1.0.13.dmg",
+  "exe": "https://github.com/EdarArts/syncalign/releases/download/v1.0.13/SyncAlign-1.0.13-instalador.exe"
+}
